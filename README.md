@@ -19,7 +19,7 @@ It collects the architecture, onboarding flow, per-invoice lifecycle and lessons
 
 ## Two ways to build it in SAP
 
-1. **Standard: SAP Document and Reporting Compliance (DRC).** The eDocument framework creates the eDocument from billing / FI, and SAP's cloud integration signs it and talks to ZATCA. Start with SAP Note **3095262** (SAP Document Compliance Saudi Arabia: eInvoicing).
+1. **Standard: SAP Document and Reporting Compliance (DRC).** The eDocument framework creates the eDocument from billing / FI, and SAP's cloud integration signs it and talks to ZATCA. Start with SAP Note [**3095262**](https://me.sap.com/notes/3095262) (SAP Document Compliance Saudi Arabia: eInvoicing).
 2. **Custom: Z-layer in S/4HANA + middleware.** ABAP builds the UBL XML and manages ICV/PIH; middleware (e.g. SAP Integration Suite) signs and calls the Fatoora APIs. Used where DRC is not licensed or not yet available for the release.
 
 See [`docs/architecture.md`](docs/architecture.md) for when to choose each.

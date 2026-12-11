@@ -20,7 +20,7 @@
 - SAP's cloud integration handles signing and the ZATCA connection.
 - Onboarding (CSR, compliance CSID, compliance checks, production CSID) is driven from the SAP side.
 - **Choose it when:** you are licensed for DRC and on a supported release. It reduces custom code and follows ZATCA changes through SAP notes.
-- **Start with:** SAP Note 3095262, then the notes it lists in the required sequence.
+- **Start with:** [SAP Note 3095262](https://me.sap.com/notes/3095262), then the notes it lists in the required sequence.
 
 ## Option 2 — Custom Z-layer + middleware
 
